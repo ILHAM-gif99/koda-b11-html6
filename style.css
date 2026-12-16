@@ -29,11 +29,9 @@ nav{
 }
 
 a{
-    border: unset;
     color: white;
+    text-decoration: none;
     padding: 14px;
-    border: unset;
-    border-bottom: 2px #6367FF;
 }
 
 a:hover{
