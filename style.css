@@ -1,40 +1,252 @@
 body{
-    background-color: lavender;
+    background-color: white;
 }
+
 nav{
     position: relative;
-    top: 0px;
-    padding: 10px;
-    background-color: navy;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background-color: white;
+    height: 60px;
 }
 
-@media(width >= 648px){
-    nav > ul > li{
-    display: inline;
-    position: relative;
-    top: 0px;
-    list-style: none;
-    margin-bottom: 10px;
+.logo{
+    color: black;
+    margin: 10px;
 }
+
+.nav{
+    display: flex;
+    justify-content: center;
+    gap: 50px;
 }
+
+.nav a{
+    text-decoration: none;
+    color: black;
+}
+
+.nav a:hover{
+    text-decoration: none;
+    color: orange;
+}
+
+.btn{
+    display: flex;
+    justify-content: space-between;
+    gap: 8px;
+    margin: 10px;
+}
+
+.si{
+    background-color: orange;
+    border-radius: 999px;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+.si:hover{
+    background-color: #ffb428;
+    border-radius: 999px;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+.ft{
+    background-color: white;
+    border-radius: 999px;
+    color: orange;
+    padding: 8px;
+    border: none;
+}
+
+.ft:hover{
+    background-color: orange;
+    border-radius: 999px;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 130px;
+    margin-bottom: 200px;
+    gap: 10px;
+    height: 400px;
+}
+.desc-menu{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin-left: 30px;
+    gap: 16px;
+    height: fit-content;
+}
+
+.desc{
+    text-align: start;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.pesan{
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+    font-size: 70px;
+    margin-bottom: 2px;
+}
+
+.pesan span{
+    color: orange;
+}
+
+.gs{
+    background-color: #ff6f00;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+    box-shadow: 2px 3px gray;
+}
+
+.gs:hover{
+    background-color: orange;
+    color: white;
+    border-radius: 12px;
+    border: none;
+    padding: 10px;
+    font-size: 16px;
+}
+
+
 
 @media(width <= 648px){
-    nav > ul > li{
-    display: block;
-    position: relative;
-    top: 0px;
-    list-style: none;
-    margin-bottom: 10px;
-}
-}
+    nav{
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        align-items: start;
+        gap: 5px;
+        background-color: white;
+        height: auto;
+    }
+    .logo{
+        color: black;
+        margin: 5px;
+    }
+    .nav{
+        display: flex;
+        flex-direction: column;
+        align-items: start;
+        justify-content: center;
+        gap: 10px;
+        margin: 5px;
+    }
+    .nav a:hover{
+        text-decoration: none;
+        color: orange;
+    }
+    .btn{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 4px;
+        width: 100%;
+        margin: 8px;
+    }
+    .si{
+        background-color: orange;
+        border-radius: 4px;
+        color: white;
+        padding: 4px;
+        border: none;
+    }
+    .si:hover{
+        background-color: #ffb428;
+        border-radius: 4px;
+        color: white;
+        padding: 4px;
+        border: none;
+    }
+    .ft{
+        background-color: white;
+        border-radius: 4px;
+        color: orange;
+        padding: 4px;
+        border: none;
+    }
+    .ft:hover{
+        background-color: orange;
+        border-radius: 4px;
+        color: white;
+        padding: 4px;
+        border: none;
+    }
+    .menu{
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: center;
+        margin-top: 170px;
+        gap: 10px;
+        height: 400px;
+    }
+    .img_menu{
+        width: 500px;
+        height: auto;
+    }
+    .desc-menu{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        margin-left: 30px;
+        gap: 16px;
+        height: fit-content;
+    }
+    
+    .pesan{
+        font-family: Arial, Helvetica, sans-serif;
+        font-weight: bold;
+        font-size: 50px;
+        margin-bottom: 2px;
+    }
+    .desc{
+        text-align: start;
+        font-family: 'Times New Roman', Times, serif;
+        font-size: 16px;
+        text-align: justify;
+    }
 
-a{
-    color: white;
-    text-decoration: none;
-    padding: 14px;
-}
+    .pesan span{
+        color: orange;
+    }
 
-a:hover{
-    background-color: #6367FF;
+    .gs{
+        background-color: #ff6f00;
+        color: white;
+        border-radius: 12px;
+        border: none;
+        padding: 6px;
+        font-size: 12px;
+        box-shadow: 2px 3px gray;
+    }
+
+    .gs:hover{
+        background-color: orange;
+        color: white;
+        border-radius: 12px;
+        border: none;
+        padding: 6px;
+        font-size: 12px;
+    }
 }
 
