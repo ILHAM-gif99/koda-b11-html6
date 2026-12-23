@@ -1,5 +1,5 @@
 # Responsive Navbar
 
-Make navbar responsive using media query
+Make navbar responsive using media query with DOM
 
-![navbar](media-nav.gif)
+![navbar](img/result.gif)
