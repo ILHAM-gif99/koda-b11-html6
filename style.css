@@ -13,8 +13,8 @@ nav{
 }
 
 .logo{
-    color: black;
-    margin: 10px;
+    width: 48px;
+    margin-left: 30px;
 }
 
 .nav{
@@ -381,75 +381,212 @@ nav{
     font-size: 16px;
 }
 
+.sect-five{
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 100px;
+}
+
+.menu-fiv{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+}
+
+.sbj-f{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 8px;
+}
+
+.sbj-f span{
+    color: #ff6f00;
+}
+
+.desc-f{
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 20px;
+}
+
+.card-full-fv{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    align-items: end;
+    margin-top: 40px;
+}
+
+.card-fv{
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    background-color: white;
+    width: 500px;
+    height: 200px;
+    border-radius: 12px;
+    margin-left: 50px;
+    box-shadow: 2px 2px 3px 2px gray;
+}
+
+.card-fv-point{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 20px;
+    background-color: white;
+    width: 500px;
+    height: 250px;
+    border-radius: 12px;
+    margin-left: 50px;
+    box-shadow: 2px 4px 4px 4px gray;
+}
+
+.desc-card-fv-point{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.desc-fv-point{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.profil-point{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-cli-point{
+    width: 52px;
+}
+
+.nama-point{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+}
+
+.nm-point{
+    color: #ff6f00;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+}
+
+.asal-point{
+    margin-top: -14px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+}
+
+.rating-point{
+    width: 100px;
+}
+
+
+.desc-card-fv{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: start;
+}
+
+.desc-fv{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.profil{
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    gap: 10px;
+}
+
+.img-cli{
+    width: 48px;
+}
+
+.nama{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 2px;
+}
+
+.nm{
+    color: #ff6f00;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 14px;
+}
+
+.asal{
+    margin-top: -14px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 12px;
+}
+
+.rating{
+    width: 100px;
+}
+
 
 @media(width <= 648px){
     nav{
-        position: relative;
-        display: flex;
         flex-direction: column;
-        justify-content: space-between;
         align-items: center;
         gap: 5px;
-        background-color: white;
         height: auto;
     }
     .logo{
-        color: black;
         margin: 5px;
     }
+
     .nav{
-        display: flex;
         flex-direction: column;
         align-items: center;
-        justify-content: center;
         gap: 10px;
         margin: 5px;
     }
-    .nav a:hover{
-        text-decoration: none;
-        color: orange;
-    }
+
     .btn{
-        display: flex;
         flex-direction: column;
         align-items: center;
-        justify-content: space-between;
         gap: 4px;
-        width: 100%;
         margin: 8px;
     }
     .si{
-        background-color: orange;
         border-radius: 4px;
-        color: white;
         padding: 4px;
-        border: none;
     }
     .si:hover{
-        background-color: #ffb428;
         border-radius: 4px;
-        color: white;
         padding: 4px;
-        border: none;
     }
     .ft{
-        background-color: white;
         border-radius: 4px;
-        color: orange;
         width: 90px;
         padding: 4px;
-        border: none;
     }
     .ft:hover{
-        background-color: orange;
         border-radius: 4px;
-        color: white;
         width: 90px;
         padding: 4px;
-        border: none;
     }
     .menu{
-        display: flex;
         justify-content: center;
         flex-direction: column;
         align-items: center;
@@ -462,7 +599,6 @@ nav{
         height: auto;
     }
     .desc-menu{
-        display: flex;
         flex-direction: column;
         justify-content: space-between;
         margin-left: 30px;
@@ -471,70 +607,44 @@ nav{
     }
     
     .pesan{
-        font-family: Arial, Helvetica, sans-serif;
-        font-weight: bold;
         font-size: 50px;
         margin-bottom: 2px;
     }
     .desc{
-        text-align: start;
-        font-family: 'Times New Roman', Times, serif;
         font-size: 16px;
         text-align: justify;
     }
 
-    .pesan span{
-        color: orange;
-    }
-
     .gs{
-        background-color: #ff6f00;
-        color: white;
         border-radius: 12px;
-        border: none;
         padding: 10px;
         font-size: 14px;
-        box-shadow: 2px 3px gray;
     }
 
     .gs:hover{
-        background-color: orange;
-        color: white;
         border-radius: 12px;
-        border: none;
         padding: 10px;
-        font-size: 12px;
+        font-size: 14px;
     }
 
     .menu-sec{
-        display: flex;
         justify-content: center;
         flex-direction: column;
         align-items: center;
         margin-left: 30px;
         margin-top: 200px;
-        gap: 2px;
     }
 
     .sbj-s{
-        font-family: Arial, Helvetica, sans-serif;
         font-size: 30px;
-        font-weight: bold;
         margin-bottom: 8px;
     }
 
-    .sbj-s span{
-        color: #ff6f00;
-    }
-
     .desc-s{
-        text-align: center;
-        font-family: 'Times New Roman', Times, serif;
         font-size: 16px;
     }
 
     .card-full{
-        display: flex;
         justify-content: center;
         flex-direction: column;
         align-items: center;
@@ -542,33 +652,7 @@ nav{
         margin-top: 40px;
     }
 
-    .card{
-        display: flex;
-        padding: 10px;
-        background-color: white;
-        width: fit-content;
-        height: auto;
-        border-radius: 16px;
-        margin-left: 30px;
-        box-shadow: 2px 2px 3px 2px gray;
-    }
-
-    .desc-card{
-        display: flex;
-        flex-direction: column;
-        justify-content: center;
-        align-items: start;
-    }
-
-    .jdl-card{
-        font-family: Arial, Helvetica, sans-serif ;
-        font-size: 24px;
-        font-weight: bold;
-        margin-bottom: 2px;
-        text-align: justify;
-    }
     .sect-three{
-        display: flex;
         flex-direction: column;
         align-items: center;
         height: auto;
@@ -596,26 +680,17 @@ nav{
     }
 
     .jdl-thr{
-        font-family: Arial, Helvetica, sans-serif;
         font-size: 40px;
-        font-weight: bold;
         margin-bottom: 4px;
     }
 
-    .jdl-thr span{
-        color: orange;
-    }
-
     .desc-thre{
-        font-family: 'Times New Roman', Times, serif;
         font-size: 16px;
         margin-top: 2px;
         margin-bottom: -20px;
     }
 
     .list{
-        list-style: none;
-        display: flex;
         flex-direction: column;
         gap: 8px;
         justify-content: center;
@@ -624,12 +699,9 @@ nav{
     }
 
     .no-list{
-        background-color: #ff6f00;
-        border-radius: 100%;
         font-size: 40px;
         width: 50px;
         text-align: center;
-        color: white;
     }
 
     .isi-list{
@@ -637,80 +709,52 @@ nav{
         align-items: center;
         margin-top: -50px;
         flex-direction: column;
-        width: fit-content;
-        height: max-content;
+        
     }
 
     .jdl-list{
-        font-family: Arial, Helvetica, sans-serif;
-        font-weight: bolder;
         font-size: 20px;
         margin-bottom: 2px;
     }
 
     .desc-list{
-        font-family: 'Times New Roman', Times, serif;
         font-size: 16px;
         margin-top: 2px;
     }
 
     .sect-list{
-        display: flex;
-        flex-direction: column;
-        gap: 2px;
         align-items: center;
         justify-content: start;
         margin-bottom: 50px;
     }
 
     .btn-list{
-        display: flex;
         gap: 30px;
         justify-content: center;
-        margin-bottom: 100px;
     }
 
     .gs-list{
-        background-color: #ff6f00 ;
-        color: white;
-        border-radius: 12px;
-        border: 1px solid #ff6f00;
         padding: 10px 24px;
         font-size: 12px;
-        box-shadow: 2px 3px gray;
     }
     .gs-list:hover{
-        background-color: #fca05a ;
-        color: white;
         border-radius: 12px;
-        border: 1px solid #ff6f00;
         padding: 10px 24px;
         font-size: 12px;
-        box-shadow: 2px 3px gray;
     }
     .rs{
-        background-color: transparent ;
-        color: #ff6f00;
         border-radius: 12px;
-        border: 1px solid #ff6f00;
         padding: 10px 24px;
         font-size: 12px;
-        box-shadow: 2px 3px gray;
     }
 
     .rs:hover{
-        background-color:  #fbe6dc ;
-        color: #ff6f00;
         border-radius: 12px;
-        border: 1px solid #ff6f00;
         padding: 10px 24px;
         font-size: 12px;
-        box-shadow: 2px 3px gray;
     }
     .menu-four{
-        display: flex;
         flex-direction: column;
-        align-items: center;
         height: auto;
         gap: 50px;
     }
@@ -721,48 +765,169 @@ nav{
     }
 
     .desc-menu-four{
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
         margin-left: -55px;
         gap: 10px;
-        height: fit-content;
     }
 
     .desc-four{
-        text-align: start;
-        font-family: 'Times New Roman', Times, serif;
         font-size: 16px;
     }
 
     .pesan-four{
-        font-family: Arial, Helvetica, sans-serif;
-        font-weight: bold;
         font-size: 50px;
         margin-bottom: 2px;
     }
 
-    .pesan-four span{
-        color: orange;
-    }
-
     .gs-four{
-        background-color: #ff6f00;
-        color: white;
         border-radius: 8px;
-        border: none;
         padding: 8px;
         font-size: 10px;
-        box-shadow: 2px 3px gray;
     }
 
     .gs-four:hover{
-        background-color: orange;
-        color: white;
         border-radius: 8px;
-        border: none;
         padding: 8px;
         font-size: 10px;
+    }
+
+    .sbj-f{
+        font-size: 40px;
+        margin-bottom: 8px;
+    }
+
+    .desc-f{
+        text-align: center;
+        font-size: 16px;
+    }
+
+    .card-full-fv{
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+        align-items: end;
+        margin-top: 40px;
+    }
+
+    .card-fv{
+        display: flex;
+        flex-direction: column;
+        padding: 20px;
+        background-color: white;
+        width: 500px;
+        height: 200px;
+        border-radius: 12px;
+        margin-left: 50px;
+        box-shadow: 2px 2px 3px 2px gray;
+    }
+
+    .card-fv-point{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 20px;
+        background-color: white;
+        width: 500px;
+        height: 250px;
+        border-radius: 12px;
+        margin-left: 50px;
+        box-shadow: 2px 4px 4px 4px gray;
+    }
+
+    .desc-card-fv-point{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .desc-fv-point{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 16px;
+    }
+
+    .profil-point{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .img-cli-point{
+        width: 52px;
+    }
+
+    .nama-point{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 2px;
+    }
+
+    .nm-point{
+        color: #ff6f00;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 18px;
+    }
+
+    .asal-point{
+        margin-top: -14px;
+        font-weight: 500;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 16px;
+    }
+
+    .rating-point{
+        width: 100px;
+    }
+
+
+    .desc-card-fv{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: start;
+    }
+
+    .desc-fv{
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+    }
+
+    .profil{
+        display: flex;
+        justify-content: start;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .img-cli{
+        width: 48px;
+    }
+
+    .nama{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 2px;
+    }
+
+    .nm{
+        color: #ff6f00;
+        font-weight: bold;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 14px;
+    }
+
+    .asal{
+        margin-top: -14px;
+        font-weight: 500;
+        font-family: Arial, Helvetica, sans-serif;
+        font-size: 12px;
+    }
+
+    .rating{
+        width: 100px;
     }
     
 }
